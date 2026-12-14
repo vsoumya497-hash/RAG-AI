@@ -42,7 +42,7 @@ Developed a RAG-based AI Conversational Agent that answers customer queries usin
 
   ---
 
-  ## ⚙️ How It Works
+## ⚙️ How It Works
 1. User enters a question.
 2. The query is converted into vector embeddings.
 3. Similar documents are retrieved from the vector database.
@@ -56,3 +56,12 @@ Developed a RAG-based AI Conversational Agent that answers customer queries usin
 
 - 🤖 Advanced AI Model Integration – Improve response accuracy by integrating more powerful Large Language Models (LLMs).
 - 🌐 Multi-Language Support – Enable conversations in multiple languages for better user accessibility.
+
+---
+
+## 👨‍💻 Author
+
+**Soumya Vallala**
+
+- GitHub: https://github.com/vsoumya497-hash
+
