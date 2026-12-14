@@ -41,6 +41,16 @@ Developed a RAG-based AI Conversational Agent that answers customer queries usin
 - AI/ML
 
   ---
+
+  ## ⚙️ How It Works
+1. User enters a question.
+2. The query is converted into vector embeddings.
+3. Similar documents are retrieved from the vector database.
+4. Retrieved context is combined with the user query.
+5. The language model generates an accurate response.
+6. The answer is displayed to the user.
+
+---
   
 ## 🚀 Future Enhancements
 
